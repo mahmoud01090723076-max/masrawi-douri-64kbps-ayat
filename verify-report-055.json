@@ -1,0 +1,50 @@
+{
+ "pages": [
+  531,
+  534
+ ],
+ "total_master_s": 541.739,
+ "files_total": 78,
+ "sum_files_dur_s": 541.744,
+ "expected_sum_s": 541.739,
+ "sum_diff_s": 0.005,
+ "counting": "madani-first (duri.json, 6217 ayahs total)",
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 75,
+  "madd": 1,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "055034",
+   268.508
+  ]
+ ],
+ "basmalah_units": [
+  [
+   "055000",
+   43.935,
+   48.774
+  ]
+ ],
+ "surahs": {
+  "055": {
+   "ayahs": 77,
+   "files": 78,
+   "first": "055000",
+   "last": "055077",
+   "sum_dur_s": 541.744,
+   "span_s": 541.739
+  }
+ },
+ "verification": {
+  "files": 78,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.667
+ }
+}
