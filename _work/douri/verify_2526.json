@@ -1,0 +1,4439 @@
+[
+ {
+  "key": "026001",
+  "kind": "transcription",
+  "recall": 0.0,
+  "exp_words": 1,
+  "matched": 0,
+  "extras": [
+   "بسيب"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.69,
+  "mp3_dur": 4.69,
+  "asr": "بسيب"
+ },
+ {
+  "key": "026002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.82,
+  "mp3_dur": 7.82,
+  "asr": "من تلك آيات الكتاب المبين"
+ },
+ {
+  "key": "025000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.17,
+  "mp3_dur": 6.171,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "025001",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "extras": [
+   "الزمنفوا",
+   "قنا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.58,
+  "mp3_dur": 12.576,
+  "asr": "ثبارك الذين الزمنفوا قنا عدى عبدين يكون للعالمين نذيرا"
+ },
+ {
+  "key": "025002",
+  "kind": "pass",
+  "recall": 0.947,
+  "exp_words": 19,
+  "matched": 18,
+  "extras": [
+   "دم",
+   "رموت"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 22.9,
+  "mp3_dur": 22.903,
+  "asr": "الذي لهم ملك السماعات والأرض ولم يدخذ ولا دم ولم يكله شريك في الملك وخانق كل شيء فقد رموت قديرة"
+ },
+ {
+  "key": "025003",
+  "kind": "pass",
+  "recall": 0.909,
+  "exp_words": 22,
+  "matched": 20,
+  "extras": [
+   "ودخذ",
+   "لعن",
+   "فسين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 30.62,
+  "mp3_dur": 30.62,
+  "asr": "ودخذ من دونه عالها تلا يخلقون شيحا وهم يخلقون ولا يمليقون لعن فسين ضروا ولا نفعوا ولا يملكون موتو ولا حياة ولا نصور"
+ },
+ {
+  "key": "025004",
+  "kind": "pass",
+  "recall": 0.812,
+  "exp_words": 16,
+  "matched": 13,
+  "extras": [
+   "فهم",
+   "اذ",
+   "كنت",
+   "اعليه"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 20.98,
+  "mp3_dur": 20.978,
+  "asr": "وقال الذينك فهم إن هذا إلا إذ كنت تريه أعلىه عليه قوم أخرون فقد جاء ظلم وزورة"
+ },
+ {
+  "key": "025005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.15,
+  "mp3_dur": 14.153,
+  "asr": "وقالوا أساطر الأولينك تتبها فه يتم لا علي بكرة وأصيلة"
+ },
+ {
+  "key": "025006",
+  "kind": "pass",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "extras": [
+   "كل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.62,
+  "mp3_dur": 15.624,
+  "asr": "كل آزله الذي يعلم السر في السماوات والأرض. إنه كان غفور الرحيمة"
+ },
+ {
+  "key": "025007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "extras": [
+   "ما",
+   "فا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 19.8,
+  "mp3_dur": 19.795,
+  "asr": "وقاله مالي هذا الرسول يتكل الطعامة ويمشي في الأسواق لولا أنزل إليه ما لكم فا يكون معه نذيرا"
+ },
+ {
+  "key": "025008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 17,
+  "matched": 17,
+  "extras": [
+   "تريا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 23.49,
+  "mp3_dur": 23.492,
+  "asr": "أو يلقى إليه كازل أو تكون له جنة تريا كل منها وقال الظالمون إنت تتبيرون إلا رجل مسرورة"
+ },
+ {
+  "key": "025009",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "هو",
+   "ظر"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.24,
+  "mp3_dur": 11.244,
+  "asr": "هو ظر كيف ظر بولك الأمثال فضله فلا يستطيعون سبيلا"
+ },
+ {
+  "key": "025010",
+  "kind": "pass",
+  "recall": 0.824,
+  "exp_words": 17,
+  "matched": 14,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 21.77,
+  "mp3_dur": 21.765,
+  "asr": "تبارك الذين شاء جعلك خير من ذلك جنات تجري من تحتها الأنهار ويجعلك قصور"
+ },
+ {
+  "key": "025011",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [
+   "مل",
+   "رو"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.64,
+  "mp3_dur": 11.639,
+  "asr": "مل كذب بساعة وأعتدنا لمن كذب بساعة سعي رو"
+ },
+ {
+  "key": "025012",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "مولاه"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.76,
+  "mp3_dur": 14.757,
+  "asr": "إذا رأتكم من مكان بعيد سمع مولاة غيضا وزفيرا"
+ },
+ {
+  "key": "025013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.42,
+  "mp3_dur": 12.417,
+  "asr": "وإذا ألكو منها مكانوا ضيقاً مقررنين ذعوهنا لك ثبورا"
+ },
+ {
+  "key": "025014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "عم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.77,
+  "mp3_dur": 10.766,
+  "asr": "لا تدعوا اليوم سبور عم واحدا ودعوا سبور كثيرة"
+ },
+ {
+  "key": "025015",
+  "kind": "pass",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "extras": [
+   "كل",
+   "هذا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 16.7,
+  "mp3_dur": 16.697,
+  "asr": "كل هذا لك خير أمجنة الخلد التي وقد المتقود كانت لهم جزاء ومصير"
+ },
+ {
+  "key": "025016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.11,
+  "mp3_dur": 14.113,
+  "asr": "لهم فيها ما يشاءون خالدين كان على ربك وعدا مسؤولة"
+ },
+ {
+  "key": "025017",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 16,
+  "matched": 12,
+  "extras": [
+   "نحصوم",
+   "فا",
+   "يمضل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 20.75,
+  "mp3_dur": 20.748,
+  "asr": "يوم نحصوم وما يعبدون من دون الله فا يقول أنتم أضلتم عبادها أولاء يمضل السبيل"
+ },
+ {
+  "key": "025018",
+  "kind": "pass",
+  "recall": 0.952,
+  "exp_words": 21,
+  "matched": 20,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 28.58,
+  "mp3_dur": 28.575,
+  "asr": "قالوا سبحانك ما كان ينبغي لنا أن نتخذ من دونك من أولياء ولكن متعتهم وأباءهم حتى لسلذكر وكانوا قوما بورا"
+ },
+ {
+  "key": "025019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 23.1,
+  "mp3_dur": 23.102,
+  "asr": "فقد كنتبوكم بما تقولون فما يستطيعون صفع ولا نصر ومن يظل منكم نذقوا عذاب كبيرة"
+ },
+ {
+  "key": "025020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 20,
+  "matched": 20,
+  "extras": [
+   "لا",
+   "و",
+   "وكنا",
+   "برسين",
+   "يا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 29.04,
+  "mp3_dur": 29.044,
+  "asr": "وما أرسلنا قبلك من المرسلين إلا إنهم لا يأكلون الطعامة و يمشون في الاسواق وجعلنا بعضكم لبعض فيتنة أتصبقون وكنا رب وكنا برسين يا را"
+ },
+ {
+  "key": "025021",
+  "kind": "pass",
+  "recall": 0.895,
+  "exp_words": 19,
+  "matched": 17,
+  "extras": [
+   "انا",
+   "لقا",
+   "لا",
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 22.72,
+  "mp3_dur": 22.723,
+  "asr": "وقال الذين أنا يرجون لقاء أنا لو لا ألزل علينا الملائكة أو نري ربنا لقد استكبه في أنفسهم وأعتموا أن كبيرا"
+ },
+ {
+  "key": "025022",
+  "kind": "pass",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "extras": [
+   "اذين",
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.2,
+  "mp3_dur": 14.198,
+  "asr": "يوم يرون الملائكة نبشتري يوم إذين للمجرمين ويكونوا نحجر من محجورة"
+ },
+ {
+  "key": "025023",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "سوره"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 13.11,
+  "mp3_dur": 13.11,
+  "asr": "وقدمنا إلى ما عملوا من عمل فجعلناه بأمن سورة"
+ },
+ {
+  "key": "025024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "اذن",
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.14,
+  "mp3_dur": 11.145,
+  "asr": "أصحاب الجنة يوم إذن خير مستقر و أحسن مقيلة"
+ },
+ {
+  "key": "025025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.24,
+  "mp3_dur": 12.237,
+  "asr": "ويومت شفق السماء بالغمام ونزل الملائكة تنزيلا"
+ },
+ {
+  "key": "025026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [
+   "اذن",
+   "ماد",
+   "ان",
+   "راق"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.4,
+  "mp3_dur": 12.397,
+  "asr": "الملقوا يوم إذن الحق لروح ماد وكان يوم أن على الكيفرين عسي راق"
+ },
+ {
+  "key": "025027",
+  "kind": "pass",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "extras": [
+   "يكون",
+   "يا",
+   "تخطوا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.06,
+  "mp3_dur": 12.062,
+  "asr": "ويوم يعضوا الظالم على يدى يكون يا ليتنية تخطوا مع الرسول سبيلا"
+ },
+ {
+  "key": "025028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [
+   "يا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.6,
+  "mp3_dur": 7.604,
+  "asr": "يا ويلة ليتني لم أتخف لان خليلا"
+ },
+ {
+  "key": "025029",
+  "kind": "pass",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.36,
+  "mp3_dur": 14.357,
+  "asr": "وقد أضلني عن الدك رباد إجاءني وكان الشيطان للإنسان خذولة"
+ },
+ {
+  "key": "025030",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "روح",
+   "سمل",
+   "يا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.53,
+  "mp3_dur": 11.534,
+  "asr": "وقال روح سمل يا رب إن كوميت تخذ هذا الكرآن مهدورة"
+ },
+ {
+  "key": "025031",
+  "kind": "transcription",
+  "recall": 0.545,
+  "exp_words": 11,
+  "matched": 6,
+  "extras": [
+   "نعذو"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 16.56,
+  "mp3_dur": 16.557,
+  "asr": "وكذلك جعلنا لكل نبي نعذو ومن المجرمين"
+ },
+ {
+  "key": "025032",
+  "kind": "pass",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "extras": [
+   "السلا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 20.64,
+  "mp3_dur": 20.643,
+  "asr": "وقال الذين كفروا لولان السلا علي القرآن جملة واحدة كذلك لنثبت به فؤادك وردتلنا مترطيلة"
+ },
+ {
+  "key": "025033",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [
+   "بسيري"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.58,
+  "mp3_dur": 10.582,
+  "asr": "ولا يعتمونك بمثل إلا جناك بالحدي وأحسنة بسيرى"
+ },
+ {
+  "key": "025034",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [
+   "ما"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.91,
+  "mp3_dur": 15.914,
+  "asr": "الذين يفشرون على وجوههم إلى جهن ما أولاك شرم كالا وأضن سبيلا"
+ },
+ {
+  "key": "025035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.54,
+  "mp3_dur": 11.544,
+  "asr": "ولقد أعتين موسى الكتاب وجعلنا معم أخاهها رون وزيرق"
+ },
+ {
+  "key": "025036",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "فكل",
+   "فدم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 13.37,
+  "mp3_dur": 13.375,
+  "asr": "فكل ذابا إلى القوم الذين كذبوا بآياتنا فدم مرناهم تدميرا"
+ },
+ {
+  "key": "025037",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "extras": [
+   "او"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 20.71,
+  "mp3_dur": 20.713,
+  "asr": "وقوم نوح لما كذب روسل أو غلقناهم وجعلناهم لنيس آيه وأعتدنا للضالمين عذاب أليما"
+ },
+ {
+  "key": "025038",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.4,
+  "mp3_dur": 12.397,
+  "asr": "واده وثموده وأصحاب رسي وكرون من بين ذلك كفير"
+ },
+ {
+  "key": "025039",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.66,
+  "mp3_dur": 10.661,
+  "asr": "وكل ضربنا لأمسالة وكل تبارنا تتبير"
+ },
+ {
+  "key": "025040",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "extras": [
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 18.81,
+  "mp3_dur": 18.812,
+  "asr": "و لقد أتوا على القرية التي أمطرت مطر السن أفلم يكونوا يرغناها بل كانوا لا يوجون نسورة"
+ },
+ {
+  "key": "025041",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "extras": [
+   "اوقا",
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.82,
+  "mp3_dur": 12.821,
+  "asr": "وإبار أوقأ يتخذونك إلاهز أن أاذ الذي إبعت الله رسوله"
+ },
+ {
+  "key": "025042",
+  "kind": "pass",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "extras": [
+   "لا",
+   "تنا",
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 20.61,
+  "mp3_dur": 20.613,
+  "asr": "إن كذا لا يغللنا عن آلها تنا لو لا أرصبنا عليها وسوف يعلفون حين يرون العذاب من أضل سبيلا"
+ },
+ {
+  "key": "025043",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.56,
+  "mp3_dur": 11.559,
+  "asr": "أرأيت من التخذ إله وهو أفاء تتكون علي وكيلة"
+ },
+ {
+  "key": "025044",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 15,
+  "matched": 12,
+  "extras": [
+   "كل",
+   "ان",
+   "عامب"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 16.96,
+  "mp3_dur": 16.957,
+  "asr": "أم تحسب أن أكثرهم يسمعون أو يقلون إنهم إلا كل أن عامب لهم أضل سبيلا"
+ },
+ {
+  "key": "025045",
+  "kind": "pass",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "extras": [
+   "ضغل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 17.45,
+  "mp3_dur": 17.445,
+  "asr": "لم ترى إلى ربك كيف مدى ضغل ولو شاء لجعله ساكنا ثم جعلنا الشمس علي ذريلا"
+ },
+ {
+  "key": "025046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "ضي"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.73,
+  "mp3_dur": 7.727,
+  "asr": "ثم قبلناه إلينا قبل ضي يسيرا"
+ },
+ {
+  "key": "025047",
+  "kind": "pass",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "extras": [
+   "وحوال",
+   "سنو",
+   "را"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.79,
+  "mp3_dur": 14.791,
+  "asr": "وحوال الذي جعل لكم اللي رلبا سنو ونأوم سبات وجعل النهار نشو را"
+ },
+ {
+  "key": "025048",
+  "kind": "transcription",
+  "recall": 0.692,
+  "exp_words": 13,
+  "matched": 9,
+  "extras": [
+   "يا",
+   "حنشرن",
+   "منسسما"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 18.31,
+  "mp3_dur": 18.314,
+  "asr": "وَالَذِيْ أَوْسَلَرْ يَا حَنُشْرَنْ بَيْنَ يَدَيْ رَحْمَتِهْ وَأَنْزَلْنَا مِنَسْسَمَا إِمَا أَوْمُوا تَهُرَا"
+ },
+ {
+  "key": "025049",
+  "kind": "pass",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "extras": [
+   "دي",
+   "سياك",
+   "في"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 17.21,
+  "mp3_dur": 17.211,
+  "asr": "دي نحيبي بلدتا ميتا ونستيه منما خلقنا ألعاما وأنا سياك في را"
+ },
+ {
+  "key": "025050",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "ولا",
+   "من",
+   "نيش"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.92,
+  "mp3_dur": 12.916,
+  "asr": "ولا قصد صلفنا وبينهم ليذكروا فأبقى أكثر من نيش إلا كثورة"
+ },
+ {
+  "key": "025051",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.47,
+  "mp3_dur": 8.466,
+  "asr": "ولوشتنا لبعثنا في كل طرية النذيرة"
+ },
+ {
+  "key": "025052",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.13,
+  "mp3_dur": 11.13,
+  "asr": "فلا تطيق الكفرين وجاهدون بجهادا كبيرة"
+ },
+ {
+  "key": "025053",
+  "kind": "pass",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 20.61,
+  "mp3_dur": 20.608,
+  "asr": "فهو الذين مرجل بحرين هذا عبن فرات وهذا من الحجاج وجعل بينهما برزق وحجر محجورة"
+ },
+ {
+  "key": "025054",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.68,
+  "mp3_dur": 15.679,
+  "asr": "وهول الذي خلق من الماء بشرة فجعله نسبون وصهره وكان ربك قديره"
+ },
+ {
+  "key": "025055",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 16.22,
+  "mp3_dur": 16.218,
+  "asr": "ويعبدون من دون الله ما لا ينفعهم ولا يظورهم وكان الكافر على ربه ظهير"
+ },
+ {
+  "key": "025056",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.69,
+  "mp3_dur": 7.687,
+  "asr": "وما أرسناك إلا بشرون وديرا"
+ },
+ {
+  "key": "025057",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 14,
+  "matched": 12,
+  "extras": [
+   "كل",
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.42,
+  "mp3_dur": 14.422,
+  "asr": "كل ما أسألكم علي من أجر ان إلا من شاء يتخذ إلى رب سبيلا"
+ },
+ {
+  "key": "025058",
+  "kind": "pass",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "extras": [
+   "بدون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.17,
+  "mp3_dur": 15.165,
+  "asr": "وتوكل على الخي الذي لا يموت وسبح بحمده وكفابي بدون بغباد خبيرا"
+ },
+ {
+  "key": "025059",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 17,
+  "matched": 17,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 20.46,
+  "mp3_dur": 20.463,
+  "asr": "الذين خلق السماوات والأرض وما بينهما في ستة أيام ثم ستوى على العروش رحمان فسأل به خبيرا"
+ },
+ {
+  "key": "025060",
+  "kind": "pass",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "extras": [
+   "لو",
+   "جد"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.63,
+  "mp3_dur": 15.635,
+  "asr": "وإذا قيل لو مسجد للرحمان قالوا ومر رحمان أناس جد لما تأمرنا وزادهم نفورا"
+ },
+ {
+  "key": "025061",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [
+   "را"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.72,
+  "mp3_dur": 15.724,
+  "asr": "تبارك البيج على في السماء بروجون وجال فيها سراجون وقمرون مني را"
+ },
+ {
+  "key": "025062",
+  "kind": "transcription",
+  "recall": 0.615,
+  "exp_words": 13,
+  "matched": 8,
+  "extras": [
+   "وحوال",
+   "ليلواننا",
+   "رخ",
+   "الفتن"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.81,
+  "mp3_dur": 14.806,
+  "asr": "وحوال الذين جعلل ليلواننا رخ الفتن لمن أرادعين الذكرة أو أراد شكورة"
+ },
+ {
+  "key": "025063",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.78,
+  "mp3_dur": 15.784,
+  "asr": "وعباد رحمان الذين يمشون على الأرض اون وإذا خطبهم الجاهدون قالوا سلاما"
+ },
+ {
+  "key": "025064",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "وطيامه"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.48,
+  "mp3_dur": 8.481,
+  "asr": "والذين يبيتون لربيم سجده وطيامة"
+ },
+ {
+  "key": "025065",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.95,
+  "mp3_dur": 14.951,
+  "asr": "والذين يقولون رب نصرف عننا عذاب جهنما إن عذابا كان غرما"
+ },
+ {
+  "key": "025066",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.11,
+  "mp3_dur": 9.109,
+  "asr": "إن أسأك مستقر ومقومة"
+ },
+ {
+  "key": "025067",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.84,
+  "mp3_dur": 12.841,
+  "asr": "والذين إذا أفقوا لم يستريفوا ولم يقتروا وكان بين ذلك قواما"
+ },
+ {
+  "key": "025068",
+  "kind": "pass",
+  "recall": 0.955,
+  "exp_words": 22,
+  "matched": 21,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 24.88,
+  "mp3_dur": 24.883,
+  "asr": "فلذين لا يدعون مع الله إلا أخر ولا يكتلون نفسلتي حوام الله إلا بالحق ولا يسنون ومن يفعل ذلك يلقى أثاما"
+ },
+ {
+  "key": "025069",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [
+   "لون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.05,
+  "mp3_dur": 10.047,
+  "asr": "يضعف لون عذاب يوم القيامة ويخلد فيه موانا"
+ },
+ {
+  "key": "025070",
+  "kind": "pass",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "extras": [
+   "يبذن"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 23.23,
+  "mp3_dur": 23.227,
+  "asr": "إلا من تاب وآمن وعمل عمل صالح فأولئك يبذن الله سيئات محسنات وكان الله وفور رحيمة"
+ },
+ {
+  "key": "025071",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [
+   "ما"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.82,
+  "mp3_dur": 11.823,
+  "asr": "ومن تاب وعمل صالح فإنه يتوب إلى الله ما تابه"
+ },
+ {
+  "key": "025072",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.97,
+  "mp3_dur": 10.97,
+  "asr": "والذين لا يشهدون الزورة وإذا مروب لغوي مروك راما"
+ },
+ {
+  "key": "025073",
+  "kind": "pass",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "extras": [
+   "سمو"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.04,
+  "mp3_dur": 14.038,
+  "asr": "والذين إذا ذكروا بآيات ربهم لم يخروا عليها سمو وميانا"
+ },
+ {
+  "key": "025074",
+  "kind": "pass",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "extras": [
+   "وذل",
+   "قوات"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 19.0,
+  "mp3_dur": 19.002,
+  "asr": "والذين يقولون ربنا بلنا من أزواجنا وذل يتنا قوات أعيون وجعلنا للمتقين إماما"
+ },
+ {
+  "key": "025075",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 13.94,
+  "mp3_dur": 13.938,
+  "asr": "ولائك يجزون الغروف تبما صبر ويلقون فيها تحياتا وسلامة"
+ },
+ {
+  "key": "025076",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "الله"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.8,
+  "mp3_dur": 9.803,
+  "asr": "خالدين فيها حسن اتمستقى الله ومقاما"
+ },
+ {
+  "key": "025077",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 12,
+  "matched": 10,
+  "extras": [
+   "كل",
+   "يحبق"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.3,
+  "mp3_dur": 14.298,
+  "asr": "كل ما يحبق بكم ربي لولادوا عقكم فقد كذبتم فسوف يقون لزاما"
+ },
+ {
+  "key": "026000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.93,
+  "mp3_dur": 4.934,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "026003",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "يقونه"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.63,
+  "mp3_dur": 8.63,
+  "asr": "لعلك باخن نفسك ألا يقونه مؤمنين"
+ },
+ {
+  "key": "026004",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "extras": [
+   "شانوا",
+   "اعماكم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.63,
+  "mp3_dur": 15.629,
+  "asr": "إن شأنوا نزل عليهم من السماية فضلت أعماكم لا خاضرين"
+ },
+ {
+  "key": "026005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.69,
+  "mp3_dur": 14.687,
+  "asr": "وما يأتي من ذكر من روحمان محدة إلا كانوا عنه عرضين"
+ },
+ {
+  "key": "026006",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [
+   "كان",
+   "ده"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.31,
+  "mp3_dur": 12.312,
+  "asr": "فقد كان ده فسايتهم أمباء ما كانوا به يستهزقون"
+ },
+ {
+  "key": "026007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [
+   "او"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.81,
+  "mp3_dur": 11.809,
+  "asr": "أو لم يروا إلى الأرض كم أنبتنا فيها من كل زوج كريم"
+ },
+ {
+  "key": "026008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "يتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.79,
+  "mp3_dur": 11.788,
+  "asr": "إن في ذلك لا يتم وما كان أكثروا مؤمنين"
+ },
+ {
+  "key": "026009",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "لف"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.7,
+  "mp3_dur": 6.705,
+  "asr": "وإن ربك لف والعزيز الرحيم"
+ },
+ {
+  "key": "026010",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 8,
+  "matched": 4,
+  "extras": [
+   "والنا",
+   "دع",
+   "في"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.16,
+  "mp3_dur": 8.156,
+  "asr": "وإلنا دع ربك موسائن في القوم والمين"
+ },
+ {
+  "key": "026011",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "في",
+   "العاون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.48,
+  "mp3_dur": 6.475,
+  "asr": "قومة في العاون ألا يتكون"
+ },
+ {
+  "key": "026012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.0,
+  "mp3_dur": 7.997,
+  "asr": "قال ربي إن يأخاف أن يكذبون"
+ },
+ {
+  "key": "026013",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [
+   "يا",
+   "طريق"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.81,
+  "mp3_dur": 10.81,
+  "asr": "ويأضيك صدري ولا يا طريق لساني فأرسد إلا هارون"
+ },
+ {
+  "key": "026014",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.54,
+  "mp3_dur": 9.543,
+  "asr": "ورهم عليه ذنبون فأخافئي قتلون"
+ },
+ {
+  "key": "026015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.52,
+  "mp3_dur": 11.524,
+  "asr": "قال كلا فذابا بآياتنا إننا معكم ستمعون"
+ },
+ {
+  "key": "026016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "في"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.22,
+  "mp3_dur": 10.222,
+  "asr": "فأفتيا في العون فقول إن رسول رب العالمين"
+ },
+ {
+  "key": "026017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.24,
+  "mp3_dur": 7.239,
+  "asr": "أن أرسل معنا بني إسرائل"
+ },
+ {
+  "key": "026018",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 10,
+  "matched": 8,
+  "extras": [
+   "ولا",
+   "روم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.57,
+  "mp3_dur": 11.574,
+  "asr": "قال ألم ربك فيما وليد ولا بالتفينا من روم ركسنين"
+ },
+ {
+  "key": "026019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "دين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.97,
+  "mp3_dur": 9.972,
+  "asr": "وفعلت فعلتك التي فعلت وارت من الكيف دين"
+ },
+ {
+  "key": "026020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.07,
+  "mp3_dur": 10.067,
+  "asr": "قال فعلتها إذا وأننا من الضالين"
+ },
+ {
+  "key": "026021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.88,
+  "mp3_dur": 14.876,
+  "asr": "ففررت منكم لما خفتكم فواب لي ربي حكم وجعلني من المرسلين"
+ },
+ {
+  "key": "026022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.71,
+  "mp3_dur": 12.711,
+  "asr": "وتلك نعمة تمنوا علي أن عبت بني إسرائيل"
+ },
+ {
+  "key": "026023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "فد"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.27,
+  "mp3_dur": 6.272,
+  "asr": "قال فد العون وما ربول رادمين"
+ },
+ {
+  "key": "026024",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "قلتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.89,
+  "mp3_dur": 12.886,
+  "asr": "قال رب السماوات والأرض وما بينهما إن قلتم قنين"
+ },
+ {
+  "key": "026025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.4,
+  "mp3_dur": 6.402,
+  "asr": "قال لمن حوله ألا تستمعون"
+ },
+ {
+  "key": "026026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.26,
+  "mp3_dur": 9.264,
+  "asr": "قال ربكم و رب عبائك الأولين"
+ },
+ {
+  "key": "026027",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "يفم",
+   "لما"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.77,
+  "mp3_dur": 9.768,
+  "asr": "قال إن رسولكم الذي ارسل إلى يفم لما جنون"
+ },
+ {
+  "key": "026028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.9,
+  "mp3_dur": 12.896,
+  "asr": "قال رب المشرث والمغرب وما بينهما إن كنتم تعطلون"
+ },
+ {
+  "key": "026029",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 8,
+  "matched": 6,
+  "extras": [
+   "تخط",
+   "النكامل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.82,
+  "mp3_dur": 11.818,
+  "asr": "قال لإن تخط إلى هنغير أجعل النكامل المسجونين"
+ },
+ {
+  "key": "026030",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "وجدك"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.43,
+  "mp3_dur": 6.43,
+  "asr": "قال أولا وجدك بشيء مبين"
+ },
+ {
+  "key": "026031",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [
+   "بي"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.07,
+  "mp3_dur": 8.072,
+  "asr": "قال فأتي بي إن كنت من الصدقين"
+ },
+ {
+  "key": "026032",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "extras": [
+   "صرف",
+   "تربال"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.71,
+  "mp3_dur": 7.713,
+  "asr": "فألقى صرف إذا هي تربال مبين"
+ },
+ {
+  "key": "026033",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [
+   "لنا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.64,
+  "mp3_dur": 8.64,
+  "asr": "ونزع يده فإذا هي بيضاء لنا ظيرين"
+ },
+ {
+  "key": "026034",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.02,
+  "mp3_dur": 9.02,
+  "asr": "قال للملائحونه إن هذا لساحر عليم"
+ },
+ {
+  "key": "026035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "حريف"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.94,
+  "mp3_dur": 11.943,
+  "asr": "يريد أن يخرجكم من أرضكم بس حريف مارات أمورون"
+ },
+ {
+  "key": "026036",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.97,
+  "mp3_dur": 9.967,
+  "asr": "قالوا أرجِه وأخواه وبعث في المداء نحاشرين"
+ },
+ {
+  "key": "026037",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "صحير"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.9,
+  "mp3_dur": 5.902,
+  "asr": "يتوك بكل صحير نعليم"
+ },
+ {
+  "key": "026038",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "نمي",
+   "قاتيا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.81,
+  "mp3_dur": 7.813,
+  "asr": "فجومي عسحارة نمي قاتيا ومن معلوم"
+ },
+ {
+  "key": "026039",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.06,
+  "mp3_dur": 9.059,
+  "asr": "وقيل لن يسهل أنتم مجتمعون"
+ },
+ {
+  "key": "026040",
+  "kind": "transcription",
+  "recall": 0.714,
+  "exp_words": 7,
+  "matched": 5,
+  "extras": [
+   "من",
+   "الله",
+   "ذبين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.79,
+  "mp3_dur": 9.793,
+  "asr": "لعلنا نتبع السحرات إن كانوا من الله ذبين"
+ },
+ {
+  "key": "026041",
+  "kind": "pass",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "extras": [
+   "تقول",
+   "لفر",
+   "لما"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 18.32,
+  "mp3_dur": 18.323,
+  "asr": "فلما جاء السحر تقول لفر العون آين لما لا أجر إن كنا نحن الغالبين"
+ },
+ {
+  "key": "026042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.82,
+  "mp3_dur": 7.822,
+  "asr": "قالنا عم وإنكم إذا لمين المقربين"
+ },
+ {
+  "key": "026043",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.45,
+  "mp3_dur": 9.454,
+  "asr": "قال لهم موسى القومة أنتم القول"
+ },
+ {
+  "key": "026044",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [
+   "في"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 13.84,
+  "mp3_dur": 13.839,
+  "asr": "فألقوا حبالهم وعصيهم وقالوا بعزت في العون إنه لنحن الغالبون"
+ },
+ {
+  "key": "026045",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.91,
+  "mp3_dur": 8.91,
+  "asr": "فالقام سعصه فإذا هي تلقق ما يفكون"
+ },
+ {
+  "key": "026046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [
+   "فقل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.03,
+  "mp3_dur": 5.033,
+  "asr": "فقل في السحرات ساجدين"
+ },
+ {
+  "key": "026047",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.61,
+  "mp3_dur": 6.611,
+  "asr": "قالوا آمننا بربي العالمين"
+ },
+ {
+  "key": "026048",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "extras": [
+   "وبي"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.35,
+  "mp3_dur": 4.35,
+  "asr": "وبي موسى وعون"
+ },
+ {
+  "key": "026049",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 21,
+  "matched": 18,
+  "extras": [
+   "تم",
+   "لك",
+   "فتعلي",
+   "لا",
+   "عن",
+   "ولا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 31.95,
+  "mp3_dur": 31.952,
+  "asr": "قرآمن تم لوقب لأن آذن لكم إنه لك بيركم الذي عدمكم السحرة فرسوا فتعلى لا أقلط عن أيذيكم وأرجلكم من خلاف ولا أصليبناكم أجمعين"
+ },
+ {
+  "key": "026050",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.83,
+  "mp3_dur": 9.833,
+  "asr": "قالوا لا ضير إنا إلا ربنا من قليبون"
+ },
+ {
+  "key": "026051",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "extras": [
+   "اي",
+   "يوثر",
+   "يا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.06,
+  "mp3_dur": 15.056,
+  "asr": "إننا لطمع أي يوثر ولا ناربنا خطا يا لأنكنا أولى المؤمنين"
+ },
+ {
+  "key": "026052",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.58,
+  "mp3_dur": 11.579,
+  "asr": "وأوحين إلا موسى أن أسريب ربادي إن كم تبعون"
+ },
+ {
+  "key": "026053",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "في"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.21,
+  "mp3_dur": 7.214,
+  "asr": "فأرسر في العون في المدائن حاشدين"
+ },
+ {
+  "key": "026054",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "extras": [
+   "عقلا",
+   "الي",
+   "شنظمه"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.47,
+  "mp3_dur": 8.466,
+  "asr": "إن عقلا إلى شنظمة قليلون"
+ },
+ {
+  "key": "026055",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "extras": [
+   "نغا",
+   "يبون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.42,
+  "mp3_dur": 6.42,
+  "asr": "وإنهم لنا نغاء يبون"
+ },
+ {
+  "key": "026056",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.58,
+  "mp3_dur": 5.582,
+  "asr": "وإننا لجميع حذيون"
+ },
+ {
+  "key": "026057",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.92,
+  "mp3_dur": 7.917,
+  "asr": "فأخرجناهم من جنات وعون"
+ },
+ {
+  "key": "026058",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.07,
+  "mp3_dur": 6.071,
+  "asr": "وقنوزيوم ومقامن كريم"
+ },
+ {
+  "key": "026059",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.09,
+  "mp3_dur": 8.087,
+  "asr": "كذلك وأورتنا بني إسرائيل"
+ },
+ {
+  "key": "026060",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.46,
+  "mp3_dur": 5.463,
+  "asr": "فأتفعون مشركين"
+ },
+ {
+  "key": "026061",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [
+   "ما",
+   "كون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.45,
+  "mp3_dur": 12.452,
+  "asr": "فلما تراء الجمعاني قال أصحاب موسائد ما لمدر كون"
+ },
+ {
+  "key": "026062",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "ري"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.32,
+  "mp3_dur": 8.316,
+  "asr": "خالك لا إنما ري ربي سيحذين"
+ },
+ {
+  "key": "026063",
+  "kind": "pass",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "extras": [
+   "كان",
+   "في",
+   "القين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 15.51,
+  "mp3_dur": 15.515,
+  "asr": "فأوحين إلا موسى أنا قضر بعصا كان بحرفا فلقا فكان كله في القين كالطود العظيم"
+ },
+ {
+  "key": "026064",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.54,
+  "mp3_dur": 5.537,
+  "asr": "وأزفنا ثم الآخرين"
+ },
+ {
+  "key": "026065",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.88,
+  "mp3_dur": 7.882,
+  "asr": "وأجينا موسى ومن معه أجمعين"
+ },
+ {
+  "key": "026066",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.35,
+  "mp3_dur": 5.348,
+  "asr": "ثم أقرقنا الآخرين"
+ },
+ {
+  "key": "026067",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "يتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.2,
+  "mp3_dur": 11.2,
+  "asr": "إن في ذلك لا يتم وما كان أكثروا مؤمنين"
+ },
+ {
+  "key": "026068",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "يزروا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.27,
+  "mp3_dur": 6.272,
+  "asr": "وإن ربك لهم والعيسي يزروا رحيم"
+ },
+ {
+  "key": "026069",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "وطلوا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.14,
+  "mp3_dur": 5.138,
+  "asr": "وطلوا عليهم نبقى يبراهين"
+ },
+ {
+  "key": "026070",
+  "kind": "transcription",
+  "recall": 0.0,
+  "exp_words": 6,
+  "matched": 0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.94,
+  "mp3_dur": 6.939,
+  "asr": ""
+ },
+ {
+  "key": "026071",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.75,
+  "mp3_dur": 8.745,
+  "asr": "قالوا نعبد أصناما فنغلدها كفين"
+ },
+ {
+  "key": "026072",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.85,
+  "mp3_dur": 5.854,
+  "asr": "قال هل يسمعونكم إدتدعون"
+ },
+ {
+  "key": "026073",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.01,
+  "mp3_dur": 6.006,
+  "asr": "أو يفعلناكم أو يبغون"
+ },
+ {
+  "key": "026074",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.74,
+  "mp3_dur": 8.74,
+  "asr": "قالوا بل وجدنا أباءنا كذلك يفعلون"
+ },
+ {
+  "key": "026075",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.19,
+  "mp3_dur": 7.189,
+  "asr": "فالأفرأيتم ما كنتم تابدون"
+ },
+ {
+  "key": "026076",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.83,
+  "mp3_dur": 6.835,
+  "asr": "أنتم وأباقكم الأقدمون"
+ },
+ {
+  "key": "026077",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.54,
+  "mp3_dur": 8.536,
+  "asr": "فإنهم ردون لي إلا رب العالمين"
+ },
+ {
+  "key": "026078",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "يا",
+   "بين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.43,
+  "mp3_dur": 5.433,
+  "asr": "ألبي خلقاني فهو يا بين"
+ },
+ {
+  "key": "026079",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.68,
+  "mp3_dur": 5.677,
+  "asr": "والذي هو يطعيمني ويسبين"
+ },
+ {
+  "key": "026080",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "ادا",
+   "تن",
+   "فا",
+   "وا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.71,
+  "mp3_dur": 4.709,
+  "asr": "وَا إِدَا مَرِلْ تُنْ فَا وَا يَشْفِي"
+ },
+ {
+  "key": "026081",
+  "kind": "transcription",
+  "recall": 0.25,
+  "exp_words": 4,
+  "matched": 1,
+  "extras": [
+   "ولا",
+   "بيم",
+   "تن",
+   "ميوشين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.05,
+  "mp3_dur": 6.051,
+  "asr": "وَلَا بِيُّمِ تُنِ يَثُمْ مَيُوْشِين"
+ },
+ {
+  "key": "026082",
+  "kind": "transcription",
+  "recall": 0.625,
+  "exp_words": 8,
+  "matched": 5,
+  "extras": [
+   "اقموا",
+   "اي"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.1,
+  "mp3_dur": 10.102,
+  "asr": "والذي أقموا أي عفر لخطئة يوم الدين"
+ },
+ {
+  "key": "026083",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "extras": [
+   "بها"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.06,
+  "mp3_dur": 8.057,
+  "asr": "ربه بها بريحكم وألحقني بالصادخين"
+ },
+ {
+  "key": "026084",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.19,
+  "mp3_dur": 7.194,
+  "asr": "وجعل لي سالصدق في الاخرين"
+ },
+ {
+  "key": "026085",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.55,
+  "mp3_dur": 8.55,
+  "asr": "وجعني من ورثة جنة نعيب"
+ },
+ {
+  "key": "026086",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "extras": [
+   "واثل",
+   "عبيا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.81,
+  "mp3_dur": 10.811,
+  "asr": "واثل عبيا إنه كان من الباطلين"
+ },
+ {
+  "key": "026087",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "او",
+   "ما",
+   "يبعي"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.11,
+  "mp3_dur": 5.108,
+  "asr": "ولا تخزيني أو ما يبعى ثون"
+ },
+ {
+  "key": "026088",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.06,
+  "mp3_dur": 7.064,
+  "asr": "يوم لا يفعوا مالون ولا بنون"
+ },
+ {
+  "key": "026089",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.07,
+  "mp3_dur": 7.069,
+  "asr": "إلا من أتم الله بقلب سليم"
+ },
+ {
+  "key": "026090",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "extras": [
+   "و",
+   "فتل",
+   "نت",
+   "لل",
+   "متتل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.0,
+  "mp3_dur": 5.996,
+  "asr": "و أُزلِ فَتِل جَنَ نَتُّ لِلَ مُتَتِل"
+ },
+ {
+  "key": "026091",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [
+   "لزه"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.75,
+  "mp3_dur": 5.752,
+  "asr": "وبر لزة الجحيم للغاوين"
+ },
+ {
+  "key": "026092",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.33,
+  "mp3_dur": 6.333,
+  "asr": "وقيل لهم أينا ما كنتم تابدون"
+ },
+ {
+  "key": "026093",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.45,
+  "mp3_dur": 9.451,
+  "asr": "من دون الله هل ياصرونكم أو ينتصرون"
+ },
+ {
+  "key": "026094",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.98,
+  "mp3_dur": 5.981,
+  "asr": "فكب كبوفيا هم والغاود"
+ },
+ {
+  "key": "026095",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [
+   "ن",
+   "د",
+   "سعج"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.01,
+  "mp3_dur": 5.014,
+  "asr": "وَجُّ نُُّّ دُّ إِبِلِي سَعَجِ مَعُّن"
+ },
+ {
+  "key": "026096",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "extras": [
+   "عم",
+   "يفتر",
+   "سمون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.46,
+  "mp3_dur": 5.463,
+  "asr": "حالو عم فيها يفتر سمون"
+ },
+ {
+  "key": "026097",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "ثلضا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.28,
+  "mp3_dur": 8.283,
+  "asr": "ثلضاء إن كنال في ظلال مبين"
+ },
+ {
+  "key": "026098",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [
+   "بكم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.24,
+  "mp3_dur": 6.241,
+  "asr": "إذ نسوا بكم بربي العالمين"
+ },
+ {
+  "key": "026099",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [
+   "اضل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.76,
+  "mp3_dur": 5.762,
+  "asr": "وما أضل أنا إلا المجرمون"
+ },
+ {
+  "key": "026100",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.64,
+  "mp3_dur": 4.644,
+  "asr": "فما لنا من شفرين"
+ },
+ {
+  "key": "026101",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.12,
+  "mp3_dur": 4.121,
+  "asr": "ولا صديد حميم"
+ },
+ {
+  "key": "026102",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.09,
+  "mp3_dur": 9.094,
+  "asr": "فلو أننا لنا كروة فنقون من المؤمنين"
+ },
+ {
+  "key": "026103",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "يتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.66,
+  "mp3_dur": 11.659,
+  "asr": "إن في ذلك لا يتم وما كان أكثروا منين"
+ },
+ {
+  "key": "026104",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.42,
+  "mp3_dur": 7.418,
+  "asr": "وإن ربك له والعجيز روحيم"
+ },
+ {
+  "key": "026105",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.87,
+  "mp3_dur": 4.874,
+  "asr": "كذبت قوم ونوحين المرسالين"
+ },
+ {
+  "key": "026106",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.52,
+  "mp3_dur": 6.515,
+  "asr": "بالقال لهم أخوه نوح ألا هتتكون"
+ },
+ {
+  "key": "026107",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.89,
+  "mp3_dur": 4.889,
+  "asr": "بني لكم رسول أمين"
+ },
+ {
+  "key": "026108",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.34,
+  "mp3_dur": 4.335,
+  "asr": "فتقل الله وأطيعون"
+ },
+ {
+  "key": "026109",
+  "kind": "pass",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.22,
+  "mp3_dur": 11.224,
+  "asr": "وما أسألكم عليه من أجوء بالأجرية إلا ربلا آلمين"
+ },
+ {
+  "key": "026110",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "extras": [
+   "فدك"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.32,
+  "mp3_dur": 4.315,
+  "asr": "فدك الله وأطيعون"
+ },
+ {
+  "key": "026111",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "من",
+   "هلون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.31,
+  "mp3_dur": 7.313,
+  "asr": "قالوا أنوا من لك والتبعك الأرض هلون"
+ },
+ {
+  "key": "026112",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.42,
+  "mp3_dur": 6.415,
+  "asr": "قال وما علمي بما كانوا يعملون"
+ },
+ {
+  "key": "026113",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.77,
+  "mp3_dur": 8.765,
+  "asr": "إن غسابهم إلا على ربي لو تشعرون"
+ },
+ {
+  "key": "026114",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [
+   "دي"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.71,
+  "mp3_dur": 4.714,
+  "asr": "وما أنا بطار دي المؤمنين"
+ },
+ {
+  "key": "026115",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.37,
+  "mp3_dur": 6.365,
+  "asr": "إن أنا إلا نظير مبين"
+ },
+ {
+  "key": "026116",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 8,
+  "matched": 6,
+  "extras": [
+   "حول"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.8,
+  "mp3_dur": 10.8,
+  "asr": "قالوا لإلم تنتهيالوا حول تكونا من الموجومين"
+ },
+ {
+  "key": "026117",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.34,
+  "mp3_dur": 6.341,
+  "asr": "قال ربي إن قومي كذبون"
+ },
+ {
+  "key": "026118",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.55,
+  "mp3_dur": 11.554,
+  "asr": "فتحبيني وبينهم فتحاولنا الجني ومن معي من المؤمنين"
+ },
+ {
+  "key": "026119",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.55,
+  "mp3_dur": 8.551,
+  "asr": "فأنجيناه ومن معه في الفلك المشخون"
+ },
+ {
+  "key": "026120",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.06,
+  "mp3_dur": 6.063,
+  "asr": "ثم أغرقنا بعد الباقين"
+ },
+ {
+  "key": "026121",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.49,
+  "mp3_dur": 10.486,
+  "asr": "إن في ذلك لا آيه وما كان أكثروا مؤمنين"
+ },
+ {
+  "key": "026122",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.53,
+  "mp3_dur": 6.53,
+  "asr": "وإن ربك له والعزيز الرحيم"
+ },
+ {
+  "key": "026123",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.82,
+  "mp3_dur": 4.824,
+  "asr": "كذبت عادون المرسلين"
+ },
+ {
+  "key": "026124",
+  "kind": "pass",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.68,
+  "mp3_dur": 7.683,
+  "asr": "إلقال لهم أخوهم هدن ألا تتكون"
+ },
+ {
+  "key": "026125",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.64,
+  "mp3_dur": 5.642,
+  "asr": "إنني لقم رسول أمين"
+ },
+ {
+  "key": "026126",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.52,
+  "mp3_dur": 4.521,
+  "asr": "فتقل الله وأطيعون"
+ },
+ {
+  "key": "026127",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.85,
+  "mp3_dur": 11.853,
+  "asr": "وما أسألكم عليهم من أجوه إن أجرية إلا على رب العالمين"
+ },
+ {
+  "key": "026128",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "اياتا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.44,
+  "mp3_dur": 7.438,
+  "asr": "أتبنون بكن لريعين آياتا تعبثون"
+ },
+ {
+  "key": "026129",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.11,
+  "mp3_dur": 7.109,
+  "asr": "وتتفذون مصانع لعلكم تخلدون"
+ },
+ {
+  "key": "026130",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.98,
+  "mp3_dur": 7.982,
+  "asr": "وإذا بقشتم بقشتم جبارين"
+ },
+ {
+  "key": "026131",
+  "kind": "transcription",
+  "recall": 0.333,
+  "exp_words": 3,
+  "matched": 1,
+  "extras": [
+   "اكم",
+   "ها",
+   "القي",
+   "يا",
+   "رون",
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.45,
+  "mp3_dur": 4.45,
+  "asr": "أكم الله ها ألقى يا رون و"
+ },
+ {
+  "key": "026132",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "تقل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.16,
+  "mp3_dur": 6.161,
+  "asr": "تقل الذي أمدكم بما تعلمون"
+ },
+ {
+  "key": "026133",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "extras": [
+   "اما",
+   "الذكوا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.61,
+  "mp3_dur": 6.615,
+  "asr": "أما الذكوا بأنام وبنين"
+ },
+ {
+  "key": "026134",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "extras": [
+   "تموا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.97,
+  "mp3_dur": 4.974,
+  "asr": "وَجَنَّا تِمُوا وَيُونَ"
+ },
+ {
+  "key": "026135",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "ما",
+   "ناضيم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.46,
+  "mp3_dur": 7.458,
+  "asr": "إن يأخافوا عليكم ما ذاب يوم ناضيم"
+ },
+ {
+  "key": "026136",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.19,
+  "mp3_dur": 11.19,
+  "asr": "قالوا سواقن علينا أعضت أم لم تكم من الواعظين"
+ },
+ {
+  "key": "026137",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.96,
+  "mp3_dur": 5.961,
+  "asr": "إن هذا إلا خلق أولين"
+ },
+ {
+  "key": "026138",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [
+   "بوا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.22,
+  "mp3_dur": 4.215,
+  "asr": "وما نحن بوا الذابين"
+ },
+ {
+  "key": "026139",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "extras": [
+   "ايتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 16.17,
+  "mp3_dur": 16.173,
+  "asr": "فكذبه فأهلكناه إن في ذلك لا آيتم وما كان أكثر منين"
+ },
+ {
+  "key": "026140",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.58,
+  "mp3_dur": 6.575,
+  "asr": "وإن ربك له والعزيز ورحيم"
+ },
+ {
+  "key": "026141",
+  "kind": "transcription",
+  "recall": 0.333,
+  "exp_words": 3,
+  "matched": 1,
+  "extras": [
+   "كلا",
+   "بذمو",
+   "دول"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.68,
+  "mp3_dur": 4.684,
+  "asr": "كلا بذمو دول مرسالين"
+ },
+ {
+  "key": "026142",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.74,
+  "mp3_dur": 7.737,
+  "asr": "إذا قال لهم أخوهم صالح من ألا تتكون"
+ },
+ {
+  "key": "026143",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.21,
+  "mp3_dur": 5.213,
+  "asr": "إني لكم رسول الأمين"
+ },
+ {
+  "key": "026144",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.43,
+  "mp3_dur": 5.428,
+  "asr": "فتقب الله وأطريعون"
+ },
+ {
+  "key": "026145",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.82,
+  "mp3_dur": 11.823,
+  "asr": "وما أسألكم علي من أجر إن أجرية إلا على رب العالمين"
+ },
+ {
+  "key": "026146",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "ادد",
+   "رقون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.84,
+  "mp3_dur": 5.837,
+  "asr": "أدد رقون في ما هنا آمنين"
+ },
+ {
+  "key": "026147",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.64,
+  "mp3_dur": 5.637,
+  "asr": "في جنات وعويل"
+ },
+ {
+  "key": "026148",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "ريو",
+   "حقيم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.44,
+  "mp3_dur": 7.443,
+  "asr": "وزلوا ريو ونخلوا طلعواها حقيم"
+ },
+ {
+  "key": "026149",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "و",
+   "حيطون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.21,
+  "mp3_dur": 7.209,
+  "asr": "وταν حيطون من الجبال بيوتا فريين"
+ },
+ {
+  "key": "026150",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.53,
+  "mp3_dur": 4.535,
+  "asr": "فتقوا الله وأطيرون"
+ },
+ {
+  "key": "026151",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.76,
+  "mp3_dur": 5.762,
+  "asr": "ولا تطير أمر المسنفين"
+ },
+ {
+  "key": "026152",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.24,
+  "mp3_dur": 7.243,
+  "asr": "الذين يفسدون في الأرض ولا يسلحون"
+ },
+ {
+  "key": "026153",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.31,
+  "mp3_dur": 7.308,
+  "asr": "قالوا إنما أنتم من المسححرين"
+ },
+ {
+  "key": "026154",
+  "kind": "pass",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "extras": [
+   "نافه"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 13.77,
+  "mp3_dur": 13.774,
+  "asr": "ما أنت إلا بشروم مثل نافة بآيات إن كنت من الصدقين"
+ },
+ {
+  "key": "026155",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "قطل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.27,
+  "mp3_dur": 11.269,
+  "asr": "قال هذهنا قطل لا شربون ولكن شرب يوم معلوم"
+ },
+ {
+  "key": "026156",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.14,
+  "mp3_dur": 11.14,
+  "asr": "ولا تمسواها بسوائ فيخذكم عذاب يوم نعظيم"
+ },
+ {
+  "key": "026157",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.05,
+  "mp3_dur": 6.046,
+  "asr": "فقرواها فأصبحون عديمين"
+ },
+ {
+  "key": "026158",
+  "kind": "pass",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "extras": [
+   "فافض",
+   "يتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.77,
+  "mp3_dur": 14.766,
+  "asr": "فأفض العذاب إن في ذلك لا يتم وما كان أكثر مؤمنين"
+ },
+ {
+  "key": "026159",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.63,
+  "mp3_dur": 6.63,
+  "asr": "وإن ربك له والعزيز روحيم"
+ },
+ {
+  "key": "026160",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "extras": [
+   "قولوا",
+   "في",
+   "نيل"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.66,
+  "mp3_dur": 5.657,
+  "asr": "كذباً قولوا في نيل مروساديين"
+ },
+ {
+  "key": "026161",
+  "kind": "transcription",
+  "recall": 0.571,
+  "exp_words": 7,
+  "matched": 4,
+  "extras": [
+   "اراتا",
+   "جاكوم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.5,
+  "mp3_dur": 7.499,
+  "asr": "القالة لهم أخوهم لوطن أراتا جاكوم"
+ },
+ {
+  "key": "026162",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.92,
+  "mp3_dur": 5.921,
+  "asr": "إنني لكم رسول أمين"
+ },
+ {
+  "key": "026163",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.84,
+  "mp3_dur": 4.844,
+  "asr": "فاتك الله وأطيعون"
+ },
+ {
+  "key": "026164",
+  "kind": "pass",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "extras": [
+   "ادو"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.9,
+  "mp3_dur": 11.898,
+  "asr": "وما أسألكم عليهم من أدو إن أجرية إلا على رب العالمين"
+ },
+ {
+  "key": "026165",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.12,
+  "mp3_dur": 6.121,
+  "asr": "أتدون ذكرام من العالمين"
+ },
+ {
+  "key": "026166",
+  "kind": "pass",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 14.45,
+  "mp3_dur": 14.448,
+  "asr": "وتبارونما خلق لكم ربكم من أزواجكم بل أنتم قومنا عادون"
+ },
+ {
+  "key": "026167",
+  "kind": "pass",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.54,
+  "mp3_dur": 10.536,
+  "asr": "قالوا لإلم تنتهي عالوطل تقون من المخرجين"
+ },
+ {
+  "key": "026168",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.84,
+  "mp3_dur": 7.842,
+  "asr": "قال إني لعملكم من القالين"
+ },
+ {
+  "key": "026169",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.68,
+  "mp3_dur": 7.682,
+  "asr": "ربنا الجنى وأهليم ما يعملون"
+ },
+ {
+  "key": "026170",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.61,
+  "mp3_dur": 5.607,
+  "asr": "بنجينه أهله أجمعين"
+ },
+ {
+  "key": "026171",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "في"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.68,
+  "mp3_dur": 5.682,
+  "asr": "في المعجوز في الغابرين"
+ },
+ {
+  "key": "026172",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [
+   "دم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.9,
+  "mp3_dur": 5.902,
+  "asr": "ثم دم لرنا الآخرين"
+ },
+ {
+  "key": "026173",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.71,
+  "mp3_dur": 10.712,
+  "asr": "وأنطرنا عليهم مطرون فساء مطر المنذرين"
+ },
+ {
+  "key": "026174",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "يتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.4,
+  "mp3_dur": 11.399,
+  "asr": "إن في ذلك لا يتم وما كان أكثرهم مؤمنين"
+ },
+ {
+  "key": "026175",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.62,
+  "mp3_dur": 6.62,
+  "asr": "وإن ربك له والعزيز الرحيم"
+ },
+ {
+  "key": "026176",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.26,
+  "mp3_dur": 6.261,
+  "asr": "كذما أصحاب الأيكة المرسلين"
+ },
+ {
+  "key": "026177",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "هذ",
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.64,
+  "mp3_dur": 6.64,
+  "asr": "هذ قال لهم شعيب أن ألاتت تكون"
+ },
+ {
+  "key": "026178",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.58,
+  "mp3_dur": 5.582,
+  "asr": "إني لكم رسون الأمين"
+ },
+ {
+  "key": "026179",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.7,
+  "mp3_dur": 4.704,
+  "asr": "فاتك الله وأقيعون"
+ },
+ {
+  "key": "026180",
+  "kind": "pass",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "extras": [
+   "اده"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 11.97,
+  "mp3_dur": 11.973,
+  "asr": "وما أسألكم علي من أده إن أجرية إلا على ربلا عالمين"
+ },
+ {
+  "key": "026181",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "فنكيله"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.06,
+  "mp3_dur": 7.055,
+  "asr": "أو فنكيلة ولا تكونوا من المخسرين"
+ },
+ {
+  "key": "026182",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.66,
+  "mp3_dur": 5.662,
+  "asr": "وزنو بالكستاس المستقيم"
+ },
+ {
+  "key": "026183",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "بخص"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.11,
+  "mp3_dur": 12.113,
+  "asr": "ورات بخص الناس أشياءهم ورات عثوا في الأرض مفسدين"
+ },
+ {
+  "key": "026184",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.6,
+  "mp3_dur": 7.598,
+  "asr": "واتق الذي خلقكم والجبلة الأولين"
+ },
+ {
+  "key": "026185",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "حريم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.28,
+  "mp3_dur": 7.284,
+  "asr": "قالوا إنما أنتم من المسح حريم"
+ },
+ {
+  "key": "026186",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 12.31,
+  "mp3_dur": 12.312,
+  "asr": "وما أنت إلا بشرم مثلنا وإن ظنك لمن الكاذبين"
+ },
+ {
+  "key": "026187",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "فاسكرت"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.95,
+  "mp3_dur": 10.95,
+  "asr": "فأسكرت عليناك سفم من السما إن كنت من الصدبين"
+ },
+ {
+  "key": "026188",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "يا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.94,
+  "mp3_dur": 5.937,
+  "asr": "قال رب يا أعلم بما تعملون"
+ },
+ {
+  "key": "026189",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 13.46,
+  "mp3_dur": 13.455,
+  "asr": "فكذبوا فأخذهم عذاب يوم الغله إنه كان عذاب يوم عظيم"
+ },
+ {
+  "key": "026190",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "extras": [
+   "يتم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.92,
+  "mp3_dur": 10.915,
+  "asr": "إن في ذلك لا يتم وما كان أكثر مؤمنين"
+ },
+ {
+  "key": "026191",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "لف"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.46,
+  "mp3_dur": 6.46,
+  "asr": "وإن ربك لف والعزيز وحيم"
+ },
+ {
+  "key": "026192",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.23,
+  "mp3_dur": 7.234,
+  "asr": "وإنه لتنزل رب العالمين"
+ },
+ {
+  "key": "026193",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.29,
+  "mp3_dur": 4.286,
+  "asr": "نزال به الرحل الأمين"
+ },
+ {
+  "key": "026194",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.17,
+  "mp3_dur": 7.169,
+  "asr": "على قلبك لتقور من المنذريم"
+ },
+ {
+  "key": "026195",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.8,
+  "mp3_dur": 5.797,
+  "asr": "بلسان عربي مبين"
+ },
+ {
+  "key": "026196",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [
+   "اول"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.46,
+  "mp3_dur": 6.455,
+  "asr": "وإن أول في زبور الأولين"
+ },
+ {
+  "key": "026197",
+  "kind": "pass",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "extras": [
+   "او",
+   "يقول"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 13.22,
+  "mp3_dur": 13.22,
+  "asr": "أو لم يقول لهم آية أن أيعلمه لما أبني إسرائيل"
+ },
+ {
+  "key": "026198",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.52,
+  "mp3_dur": 6.52,
+  "asr": "ولون الزلناه على بعض الأعجمين"
+ },
+ {
+  "key": "026199",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "بي"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.4,
+  "mp3_dur": 8.401,
+  "asr": "فقرأوا عليهم ما كانوا بي مؤمنين"
+ },
+ {
+  "key": "026200",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "كبارك"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.04,
+  "mp3_dur": 7.044,
+  "asr": "كبارك سلقنا وفي قلوب المجرمين"
+ },
+ {
+  "key": "026201",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.74,
+  "mp3_dur": 7.742,
+  "asr": "لا يؤمنون به حتى يرول عذاب الأليم"
+ },
+ {
+  "key": "026202",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [
+   "يوم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.14,
+  "mp3_dur": 8.137,
+  "asr": "فيأتي يوم بغطة وهم لا يشعرون"
+ },
+ {
+  "key": "026203",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "ف",
+   "موضعون"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.94,
+  "mp3_dur": 5.941,
+  "asr": "ف يقولوا هل نحن موضعون"
+ },
+ {
+  "key": "026204",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "extras": [
+   "افاب"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.22,
+  "mp3_dur": 5.218,
+  "asr": "أفاب عذابنا يستعجلون"
+ },
+ {
+  "key": "026205",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "مدعنا",
+   "هم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.58,
+  "mp3_dur": 6.575,
+  "asr": "أفرأيت إن مدعنا هم سنين"
+ },
+ {
+  "key": "026206",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.69,
+  "mp3_dur": 7.692,
+  "asr": "ثم جاءما كانوا يوعدون"
+ },
+ {
+  "key": "026207",
+  "kind": "pass",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "extras": [
+   "ارنا"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.89,
+  "mp3_dur": 6.894,
+  "asr": "ما أرنا عنهم ما كانوا يمتعون"
+ },
+ {
+  "key": "026208",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.0,
+  "mp3_dur": 9.997,
+  "asr": "وما أهلاكنا من قرية إلا لها من ذرون"
+ },
+ {
+  "key": "026209",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.49,
+  "mp3_dur": 6.49,
+  "asr": "لكري وما كنا وليمين"
+ },
+ {
+  "key": "026210",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "extras": [
+   "بشايا",
+   "ارخين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.36,
+  "mp3_dur": 5.358,
+  "asr": "وما تنزلت بشايا أرخين"
+ },
+ {
+  "key": "026211",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.38,
+  "mp3_dur": 7.383,
+  "asr": "وما ينبغي لهم وما يستقيعون"
+ },
+ {
+  "key": "026212",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "علي",
+   "لما"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.99,
+  "mp3_dur": 5.986,
+  "asr": "إنهم علي السمعي لما عزولون"
+ },
+ {
+  "key": "026213",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 9.63,
+  "mp3_dur": 9.628,
+  "asr": "فلا تدعوا مع الله إلا أخر فتكون من المعذبين"
+ },
+ {
+  "key": "026214",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "extras": [
+   "العشره"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.97,
+  "mp3_dur": 5.971,
+  "asr": "وأذ العشرة كالأقربي"
+ },
+ {
+  "key": "026215",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.36,
+  "mp3_dur": 7.363,
+  "asr": "وصفض جناح كلمان التباعك من المؤمنين"
+ },
+ {
+  "key": "026216",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 10.54,
+  "mp3_dur": 10.536,
+  "asr": "فإن عصارك فكل إني بريء من ما تعملون"
+ },
+ {
+  "key": "026217",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "extras": [
+   "موحيم"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.14,
+  "mp3_dur": 5.138,
+  "asr": "وتوكل على العزيز موحيم"
+ },
+ {
+  "key": "026218",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.03,
+  "mp3_dur": 5.033,
+  "asr": "اللى بياريك حين تقوم"
+ },
+ {
+  "key": "026219",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [
+   "وطفن"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 4.73,
+  "mp3_dur": 4.734,
+  "asr": "وطفن نوبك في ساجدين"
+ },
+ {
+  "key": "026220",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.21,
+  "mp3_dur": 5.213,
+  "asr": "بالنه هو السميع العليم"
+ },
+ {
+  "key": "026221",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "extras": [
+   "قين"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.58,
+  "mp3_dur": 7.583,
+  "asr": "هل أنبيكم على من تنزل الشياء قين"
+ },
+ {
+  "key": "026222",
+  "kind": "pass",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "extras": [
+   "كن"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 5.72,
+  "mp3_dur": 5.723,
+  "asr": "تنزن على كن لأفاكن أذيم"
+ },
+ {
+  "key": "026223",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.46,
+  "mp3_dur": 6.46,
+  "asr": "يلقون السمع وأكثرهم كاثبون"
+ },
+ {
+  "key": "026224",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 6.42,
+  "mp3_dur": 6.415,
+  "asr": "والشعراء يتبعوا من الغاون"
+ },
+ {
+  "key": "026225",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 8.68,
+  "mp3_dur": 8.68,
+  "asr": "لم ترى أنهم في كل وادين يهيمون"
+ },
+ {
+  "key": "026226",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 7.26,
+  "mp3_dur": 7.259,
+  "asr": "وأنهم يقولون ما لا يفعلون"
+ },
+ {
+  "key": "026227",
+  "kind": "pass",
+  "recall": 0.895,
+  "exp_words": 19,
+  "matched": 17,
+  "extras": [
+   "وان",
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": [],
+  "asr_dur": 30.74,
+  "mp3_dur": 30.737,
+  "asr": "إلا الذين آمنوا وعملوا الصالحات وذكروا الله كثيرا وان تصروا من بعضما و سيعلم الذين ظلموا أي من قلبون"
+ }
+]
